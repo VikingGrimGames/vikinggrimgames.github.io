@@ -12,6 +12,8 @@ The supplied studio logo is `assets/studio-logo.png`. The supplied game artwork 
 
 ## Cloudflare Pages
 
+Project: `viking-grim-games`; preview hostname: https://viking-grim-games.pages.dev. The repository is connected to Cloudflare Pages with automatic production deployments from `main`.
+
 - Connect this existing GitHub repository using **Git integration**, not Direct Upload.
 - Project name: `viking-grim-games` (subject to availability).
 - Production branch: `main`.
