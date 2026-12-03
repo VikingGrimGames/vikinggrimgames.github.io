@@ -8,7 +8,7 @@ The checked-in HTML is ready to serve with no build step. For shared templates, 
 
 To add a game, add its details to the `games` array in the build script, add its route to the sitemap routes, and rebuild. Add an official Google Play link only once the app is published. Never invent a store package identifier.
 
-The supplied studio logo is `assets/studio-logo.png`. Game card graphics are symbolic CSS illustrations, not gameplay screenshots.
+The supplied studio logo is `assets/studio-logo.png`. The supplied game artwork is `assets/prism-path.png` and `assets/bug-hunter-title.png`. It appears on the game cards and detail pages, with the full artwork kept visible at all screen sizes.
 
 ## Cloudflare Pages
 

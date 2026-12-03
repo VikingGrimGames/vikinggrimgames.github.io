@@ -8,7 +8,7 @@ const games = [
  {slug:'bug-hunters',name:'Bug Hunters',subtitle:'A new adventure is coming.',status:'Coming soon',description:'Something new is on the horizon. Bug Hunters is coming soon from Viking Grim Games. Check back for game details and release news.',kind:'bug'}
 ];
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
-const artwork=kind=>kind==='prism'?`<div class="game-art prism-art" aria-hidden="true"><div class="beam beam-in"></div><div class="prism-shape"></div><div class="beam beam-out"></div><span class="art-caption">PRISM PATH <small>THE LIGHTKEEPER</small></span></div>`:`<div class="game-art bug-art" aria-hidden="true"><div class="radar radar-one"></div><div class="radar radar-two"></div><div class="bug-symbol">✦</div><span class="art-caption">BUG HUNTERS <small>COMING SOON</small></span></div>`;
+const artwork=kind=>kind==='prism'?`<div class="game-art prism-art supplied-art"><img src="/assets/prism-path.png" width="512" height="512" loading="lazy" alt="Prism Path artwork: a radiant multicoloured crystal above a golden pedestal"></div>`:`<div class="game-art bug-art supplied-art"><img src="/assets/bug-hunter-title.png" width="1624" height="969" loading="lazy" alt="Bug Hunter title artwork with a bee, butterfly and ladybird"></div>`;
 const card=g=>`<article class="game-card"><a class="art-link" tabindex="-1" aria-hidden="true" href="/games/${g.slug}/">${artwork(g.kind)}</a><div class="card-body"><span class="eyebrow">${g.status}</span><h3><a href="/games/${g.slug}/">${g.name}</a></h3><p>${g.subtitle}</p><a class="text-link" href="/games/${g.slug}/">Explore ${g.name}</a></div></article>`;
 function page(route,title,description,body,active='',schema=null){
  const dir=path.join(root,route); fs.mkdirSync(dir,{recursive:true});
@@ -32,4 +32,5 @@ const routes=['','games','games/prism-path','games/bug-hunters','about','contact
 fs.writeFileSync(path.join(root,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map(r=>`<url><loc>${origin}/${r?r+'/':''}</loc></url>`).join('')}</urlset>\n`);
 fs.writeFileSync(path.join(root,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 fs.writeFileSync(path.join(root,'.nojekyll'),'');
+
 
