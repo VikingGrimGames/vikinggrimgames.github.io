@@ -33,8 +33,8 @@ Project: `viking-grim-games`; preview hostname: https://viking-grim-games.pages.
 - Test the root, all page URLs, missing-page HTTP 404, sitemap.xml, robots.txt and app-ads.txt on each production hostname.
 - Check a later main-branch commit triggers a new successful Cloudflare deployment with the same commit SHA.
 - Verify navigation at desktop, tablet and mobile widths.
-- Add a confirmed public support email before game release. Do not publish residential addresses or personal telephone numbers.
-- Add approved game privacy policies before game release. No existing policy files were present in the inspected repository.
+- Public support contact: support@vikinggrimgames.com, forwarded through Cloudflare Email Routing. Do not publish residential addresses or personal telephone numbers.
+- Prism Path's recovered game policy is published at `/privacy/prism-path/`; its text lives in `content/prism-path-privacy.json`. The public contact and update date were changed on 3 December 2026. Bug Hunters still needs an approved game policy before release.
 - Prism Path is unpublished; both game pages intentionally have no download link yet.
 
 ## Google Search Console
