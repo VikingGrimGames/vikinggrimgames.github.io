@@ -44,3 +44,7 @@ The site includes canonical URLs, descriptive page titles, metadata, Organizatio
 ## Costs
 
 This website is designed for Cloudflare Pages Free and a free GitHub repository. Existing domain renewal costs remain separate. Do not enable a paid plan or add-on without the owner's approval.
+
+## Ludus Aeternus: Britannia
+
+Added 5 December 2026. Game section: `/games/ludus-aeternus-britannia/`. Policy: `/privacy/ludus-aeternus-britannia/`; policy source: `content/britannia-privacy.json`. Covers Android version 0.1.3 (code 4), package `com.ludusaeternus.britannia`, with local saves and no ads, analytics or network permission. Reassess and update before adding advertising or online data processing. The game also needs an accessible in-app policy before review. The supplied courtyard artwork comes from the A03 game assets.
